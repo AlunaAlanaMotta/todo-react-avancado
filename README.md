@@ -1,12 +1,52 @@
-# React + Vite
+# Todo React Avançado
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação de lista de tarefas (Todo List) desenvolvida em React, utilizando recursos avançados como Context API, Hooks customizados, memoization e estado persistido no localStorage.
 
-Currently, two official plugins are available:
+## Tecnologias utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React
+- JavaScript (ES6+)
+- CSS puro
+- Context API
+- Hooks (useState, useEffect, useMemo)
+- LocalStorage
 
-## Expanding the ESLint configuration
+## Estrutura do projeto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+src/
+├─ components/
+├─ context/
+├─ hooks/
+├─ App.jsx
+└─ index.jsx
+index.css
+
+## Como rodar o projeto localmente
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/SEU_USUARIO/todo-react-avancado.git
+```
+
+2.Entre na pasta do projeto:
+
+```bash
+cd todo-react-avancado
+```
+
+3.Instale as dependências:
+
+```bash
+npm install
+```
+
+4.Rode a aplicação:
+
+```bash
+npm run dev
+```
+
+5.Abra o navegador em http://localhost:5173 (ou a porta mostrada no terminal)
+
+## Desenvolvido por Alana Motta através do curso Engenheiro front end da Ebac.
